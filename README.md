@@ -1,20 +1,28 @@
 # Vultracord — Linux and Windows downloads
 
-[Download the Linux installer](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.8-btrfs-installer/Vultracord-linux.run) · [Release details and all files](https://github.com/Vultra-LLC/vultracord-releases/releases/tag/v0.1.8-btrfs-installer)
+[Download the Linux installer](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.9-theme-loading/Vultracord-linux.run) · [Release details and all files](https://github.com/Vultra-LLC/vultracord-releases/releases/tag/v0.1.9-theme-loading)
 
 No GitHub account, gh CLI or token is needed. Development history stays in the separate private repository. Corresponding shipped GPL source remains available with downloads.
 
-## Linux Btrfs capacity fix (0.1.8)
+## Themes repair (0.1.9, Linux + Windows)
+
+Local stylesheets and explicit Allow grants now use a reviewed theme-only response path on the exact frozen native hosts. Only style/font/image permissions are added; scripts, connections and unrelated host policies are not broadly allowed. The internal `vultracord` scheme is no longer offered as a malformed external-domain permission. Native approval cancellation/errors are visible. Raw GitHub CSS gets narrowly scoped stylesheet MIME handling, with nosniff retained.
+
+Online Themes opens the real Theme Library modal: a read-only public BetterDiscord catalog, search/paging, source/screenshot preview, and Apply/Remove preserving other links. The fixed-endpoint native catalog reader handles the real API's missing CORS header without OAuth, ratings or publishing. Browser tests use actual production components, real acquired public catalog/CSS bytes and built screen-style delivery. They do not certify signed-in Discord/native Windows execution or compatibility of every third-party stylesheet.
+
+Existing repaired Linux installations: fully Quit Vultracord and reopen from the application menu for the signed update. Approving a newly blocked external theme origin requires explicit trust consent and another restart. Preserve profiles/themes/backups. Windows includes the same shared fix but remains check/notice-only: its installer does not migrate or overwrite existing installations.
+
+## Earlier Linux Btrfs capacity fix (0.1.8)
 
 A zero reported total inode count means dynamic/unavailable inode accounting, not exhausted capacity. The new Linux installer, dependency staging, migration, root update and refresh guards skip only the inode constraint in that case. The actual free-block/projected-staging checks and 15% disk reserve remain required; finite inode counts retain their checks.
 
 Verified against actual Btrfs/ext4 filesystems in an isolated networkless VM, including before/after writes and exact production predicates. Final installer extraction and synthetic-HOME install/registration passed Btrfs-like/ext4-like inputs and still rejected low disk space/fixed-inode exhaustion. Full graphical install on the reporter machine is not claimed. No reformat, host mount or security-policy change is required.
 
-This is a Linux-only helper repair; it retains the 0.1.7 Custom Profile/native payload unchanged. Windows remains on its 0.1.7 build.
+That 0.1.8 release was Linux-only and retained the 0.1.7 native payload. The newer 0.1.9 theme repair updates both shared platform builds while retaining the Btrfs/launcher repairs.
 
 ## Windows test installer
 
-[Download Windows Setup.exe](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.7-profile-controls/Vultracord-Windows-Setup.exe) — Windows10/11 x64, ordinary user, private dependencies and Start Menu/Desktop launch. **Native Windows execution is not verified yet.** The prepared controller now checks signed Windows-specific public beta releases on ordinary shortcut launch. Verified-current is quiet; available/unverifiable states get a bounded notice. Windows automatic application installation/migration is NOT implemented: existing installations are retained/refused, not overwritten. Do not disable Windows protections. See WINDOWS-README.md in release assets.
+[Download Windows Setup.exe](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.9-theme-loading/Vultracord-Windows-Setup.exe) — Windows10/11 x64, ordinary user, private dependencies and Start Menu/Desktop launch. **Native Windows execution is not verified yet.** The prepared controller now checks signed Windows-specific public beta releases on ordinary shortcut launch. Verified-current is quiet; available/unverifiable states get a bounded notice. Windows automatic application installation/migration is NOT implemented: existing installations are retained/refused, not overwritten. Do not disable Windows protections. See WINDOWS-README.md in release assets.
 
 ## Launch-check repair for existing Linux installations
 

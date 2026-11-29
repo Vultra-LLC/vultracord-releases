@@ -1,16 +1,24 @@
 # Vultracord — Linux and Windows downloads
 
-[Download the Linux installer](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.6-launch-updater/Vultracord-linux.run) · [Release details and all files](https://github.com/Vultra-LLC/vultracord-releases/releases/tag/v0.1.6-launch-updater)
+[Download the Linux installer](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.8-btrfs-installer/Vultracord-linux.run) · [Release details and all files](https://github.com/Vultra-LLC/vultracord-releases/releases/tag/v0.1.8-btrfs-installer)
 
 No GitHub account, gh CLI or token is needed. Development history stays in the separate private repository. Corresponding shipped GPL source remains available with downloads.
 
+## Linux Btrfs capacity fix (0.1.8)
+
+A zero reported total inode count means dynamic/unavailable inode accounting, not exhausted capacity. The new Linux installer, dependency staging, migration, root update and refresh guards skip only the inode constraint in that case. The actual free-block/projected-staging checks and 15% disk reserve remain required; finite inode counts retain their checks.
+
+Verified against actual Btrfs/ext4 filesystems in an isolated networkless VM, including before/after writes and exact production predicates. Final installer extraction and synthetic-HOME install/registration passed Btrfs-like/ext4-like inputs and still rejected low disk space/fixed-inode exhaustion. Full graphical install on the reporter machine is not claimed. No reformat, host mount or security-policy change is required.
+
+This is a Linux-only helper repair; it retains the 0.1.7 Custom Profile/native payload unchanged. Windows remains on its 0.1.7 build.
+
 ## Windows test installer
 
-[Download Windows Setup.exe](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.6-launch-updater/Vultracord-Windows-Setup.exe) — Windows10/11 x64, ordinary user, private dependencies and Start Menu/Desktop launch. **Native Windows execution is not verified yet.** The prepared controller now checks signed Windows-specific public beta releases on ordinary shortcut launch. Verified-current is quiet; available/unverifiable states get a bounded notice. Windows automatic application installation/migration is NOT implemented: existing installations are retained/refused, not overwritten. Do not disable Windows protections. See WINDOWS-README.md in release assets.
+[Download Windows Setup.exe](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.7-profile-controls/Vultracord-Windows-Setup.exe) — Windows10/11 x64, ordinary user, private dependencies and Start Menu/Desktop launch. **Native Windows execution is not verified yet.** The prepared controller now checks signed Windows-specific public beta releases on ordinary shortcut launch. Verified-current is quiet; available/unverifiable states get a bounded notice. Windows automatic application installation/migration is NOT implemented: existing installations are retained/refused, not overwritten. Do not disable Windows protections. See WINDOWS-README.md in release assets.
 
 ## Launch-check repair for existing Linux installations
 
-The old installed menu path accidentally skipped BOTH update checks. Release 0.1.6 (signed sequence 7) performs one signed Linux check during ordinary launch preparation, including first launch; the final native pass skips only a duplicate check. A newer Windows-only release does not hide Linux updates. This repair retains the 0.1.5 native/source payload unchanged.
+For installations predating 0.1.6 only (not a routine update command): the old installed menu path accidentally skipped BOTH update checks. Release 0.1.6 (signed sequence 7) performs one signed Linux check during ordinary launch preparation, including first launch; the final native pass skips only a duplicate check. A newer Windows-only release does not hide Linux updates. This repair retains the 0.1.5 native/source payload unchanged.
 
 An already-broken checker cannot fetch its own repair. Quit Vultracord (not Log Out), then use the existing authenticated updater ONCE from the standard installed location—no new installer or profile deletion:
 

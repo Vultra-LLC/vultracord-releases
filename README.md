@@ -1,20 +1,33 @@
 # Vultracord — Linux downloads
 
-[Download the Linux installer](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.2-linux-installer/Vultracord-linux.run) · [Release details and all files](https://github.com/Vultra-LLC/vultracord-releases/releases/tag/v0.1.2-linux-installer)
+[Download the Linux installer](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.3-linux-dependencies/Vultracord-linux.run) · [Release details and all files](https://github.com/Vultra-LLC/vultracord-releases/releases/tag/v0.1.3-linux-dependencies)
 
-No GitHub account, repository access, gh CLI or token is needed. Development history is maintained separately in a private repository.
+No GitHub account, gh CLI or token is needed. Development history stays in the separate private repository. Corresponding shipped GPL source remains available with downloads.
 
 ## Install once, then use the app menu
 
-1. Quit an existing Vultracord instance (do not Log Out; Vesktop may stay open).
-2. Download Vultracord-linux.run, allow it to execute in your file manager's permissions, and run it as your ordinary user. It is a graphical per-user installer; no administrator privileges or FUSE are needed.
-3. If an existing kit is detected, choose **Use existing location** to keep its profile. Moving the entire folder is optional and requires separate explicit confirmation; there is no private-profile copy fallback.
-4. Open **Vultracord** from your application menu afterwards. No Python command is needed on each launch.
+1. Quit Vultracord if running—not Log Out. Vesktop may stay open.
+2. Download **Vultracord-linux.run**, enable execution in its file permissions and run it as your ordinary user. Alternatively, if downloaded to Downloads:
+   ```sh
+   chmod +x "$HOME/Downloads/Vultracord-linux.run" && "$HOME/Downloads/Vultracord-linux.run"
+   ```
+3. Approve any proposed missing requirements. Python/GUI/system-library packages may need your normal **Linux authorization prompt**. Only that package operation is privileged; the app/installer remain non-root. No sudo command, FUSE, GitHub login or password/token sent to a developer is needed.
+4. If a real existing kit is selected, keep its location to preserve its profile. Whole-folder moving is optional and separately confirmed. Deleted kits are not inferred from stale menu shortcuts; exact known old shortcuts can be backed up and replaced, while customized files remain protected.
+5. Afterwards open **Vultracord** from your application menu. No Python command on each launch.
 
-Python 3.11+, Node.js 22+ and a GUI dialog backend (Python Tk, zenity or kdialog) must already be available. No dependencies or system settings are silently changed. First setup downloads the original runtime directly from its publisher and verifies pinned hashes. Later updates use public HTTPS, Ed25519 signatures, exact file checks and retained public backups. Keep your existing kit/data folder if registering it in place.
+## Missing requirements
 
-## Source and safety
+- Python >=3.11 and a dialog backend (Tk, zenity or kdialog) are detected. Missing Python/GUI auto-bootstrap is allowlisted for Arch, Debian 12/13, Ubuntu 24.04/26.04 and Fedora 44/45.
+- Compatible Node >=22 is reused; otherwise the installer offers a verified app-private official Node v22.23.5 download. Your system Node and shell PATH are not changed. npm is not required to run the prebuilt app.
+- Pinned original native files are checked before library inspection. Mapped missing system libraries require consent/native authorization and a successful recheck. Unknown missing libraries or unavailable native authorization fail with an explanation rather than guessing or weakening security.
+- No repositories, default audio/compositor settings or sandbox protections are changed. An obsolete game-distribution module needing retired OpenSSL 1.1 remains unavailable; obsolete crypto is not installed and does not block normal chat/media startup.
 
-The portable source-complete ZIP is optional; its source.tar.xz contains corresponding GPL mod source and attribution. A private development repository does not make that distributed GPL code secret. Original proprietary native binaries and C++ source are not redistributed or claimed recovered. The installer carries its readable GPL Python/bootstrap sources.
+First setup acquires original runtime files directly from their publisher and verifies pinned hashes. Updates are anonymous HTTPS with Ed25519 signatures, exact public-file checks and retained backups. Keep existing data and update backups; never delete them to bypass a refusal.
 
-This is experimental. Source review and fixture tests do not certify every addon, live Discord compatibility, two-account sharing, hardware, Windows or your Wayland desktop. Never share credentials, signed-in profiles, raw logs or dumps. Never delete transaction backups to bypass an integrity refusal.
+## Source and verification
+
+The optional kit ZIP contains source.tar.xz with corresponding GPL mod source and attribution; linux-installer-source.zip contains editable installer/helpers and tests. Private development history does not make distributed GPL code secret. Original proprietary native binaries and C++ source are not redistributed or claimed recovered.
+
+Verified: real signed installer shell/extraction/menu registration; actual official Node download/extraction/version/cache checks; full pinned native setup and library inspection in a synthetic HOME; simulated missing-dependency/native-authorization/cancellation cases. No host packages were installed during testing. Actual GUI/polkit behavior on every distro and this release's owner Arch/Wayland application launch remain unverified.
+
+Experimental: this is not certification of every addon, hardware feature, live Discord compatibility, two-account sharing or Windows execution. Never send credentials, signed-in profiles, raw logs or dumps.

@@ -1,23 +1,23 @@
 # Vultracord — Linux downloads
 
-[Download the Linux installer](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.3-linux-dependencies/Vultracord-linux-repair.run) · [Release details and all files](https://github.com/Vultra-LLC/vultracord-releases/releases/tag/v0.1.3-linux-dependencies)
+[Download the Linux installer](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.4-generated-files/Vultracord-linux.run) · [Release details and all files](https://github.com/Vultra-LLC/vultracord-releases/releases/tag/v0.1.4-generated-files)
 
 No GitHub account, gh CLI or token is needed. Development history stays in the separate private repository. Corresponding shipped GPL source remains available with downloads.
 
 ## Install once, then use the app menu
 
 1. Quit Vultracord if running—not Log Out. Vesktop may stay open.
-2. Download **Vultracord-linux-repair.run**, enable execution in its file permissions and run it as your ordinary user. Alternatively, if downloaded to Downloads:
+2. Download **Vultracord-linux.run**, enable execution in its file permissions and run it as your ordinary user. Alternatively, if downloaded to Downloads:
    ```sh
-   chmod +x "$HOME/Downloads/Vultracord-linux-repair.run" && "$HOME/Downloads/Vultracord-linux-repair.run"
+   chmod +x "$HOME/Downloads/Vultracord-linux.run" && "$HOME/Downloads/Vultracord-linux.run"
    ```
 3. Approve any proposed missing requirements. Python/GUI/system-library packages may need your normal **Linux authorization prompt**. Only that package operation is privileged; the app/installer remain non-root. No sudo command, FUSE, GitHub login or password/token sent to a developer is needed.
 4. If a real existing kit is selected, keep its location to preserve its profile. Whole-folder moving is optional and separately confirmed. Deleted kits are not inferred from stale menu shortcuts; exact known old shortcuts can be backed up and replaced, while customized files remain protected.
 5. Afterwards open **Vultracord** from your application menu. No Python command on each launch.
 
-## Completed-update installer repair
+## Completed-update and generated-file setup repairs
 
-Use the repair installer linked above if setup reported `Existing update transaction retained`. It verifies completed journals and retained backups instead of refusing their presence. Truly interrupted, corrupted or mismatched transactions still stop safely; never delete journals or profiles to bypass them. The repair also preserves the specific native setup error in graphical dialogs. Original installer/download assets are retained for provenance; normal application update metadata is unchanged.
+Use the updated installer linked above if setup reported `Existing update transaction retained`. It verifies completed journals and retained backups instead of refusing their presence. Truly interrupted, corrupted or mismatched transactions still stop safely; never delete journals or profiles to bypass them. The shipped setup now admits only the bounded known app-generated startup cache and log filenames by metadata, without reading or moving their contents during installation. Unknown/unsafe files remain refused. The repair also preserves the specific native setup error in graphical dialogs. Original installer/download assets are retained for provenance; normal application update metadata is unchanged.
 
 ## Missing requirements
 

@@ -1,12 +1,24 @@
-# Vultracord — Linux downloads
+# Vultracord — Linux and Windows downloads
 
-[Download the Linux installer](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.4-generated-files/Vultracord-linux.run) · [Release details and all files](https://github.com/Vultra-LLC/vultracord-releases/releases/tag/v0.1.4-generated-files)
+[Download the Linux installer](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.6-launch-updater/Vultracord-linux.run) · [Release details and all files](https://github.com/Vultra-LLC/vultracord-releases/releases/tag/v0.1.6-launch-updater)
 
 No GitHub account, gh CLI or token is needed. Development history stays in the separate private repository. Corresponding shipped GPL source remains available with downloads.
 
 ## Windows test installer
 
-[Download Windows Setup.exe](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.4-generated-files/Vultracord-Windows-Setup.exe) — Windows10/11 x64, ordinary user, private dependencies and Start Menu/Desktop launch. **Native Windows execution is not verified yet.** This unsigned experimental build still needs a real Windows tester for installation/startup/media. Windows automatic app updates are not implemented; Linux updates are unaffected. Do not disable Windows protections. See WINDOWS-README.md in release assets.
+[Download Windows Setup.exe](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.6-launch-updater/Vultracord-Windows-Setup.exe) — Windows10/11 x64, ordinary user, private dependencies and Start Menu/Desktop launch. **Native Windows execution is not verified yet.** The prepared controller now checks signed Windows-specific public beta releases on ordinary shortcut launch. Verified-current is quiet; available/unverifiable states get a bounded notice. Windows automatic application installation/migration is NOT implemented: existing installations are retained/refused, not overwritten. Do not disable Windows protections. See WINDOWS-README.md in release assets.
+
+## Launch-check repair for existing Linux installations
+
+The old installed menu path accidentally skipped BOTH update checks. Release 0.1.6 (signed sequence 7) performs one signed Linux check during ordinary launch preparation, including first launch; the final native pass skips only a duplicate check. A newer Windows-only release does not hide Linux updates. This repair retains the 0.1.5 native/source payload unchanged.
+
+An already-broken checker cannot fetch its own repair. Quit Vultracord (not Log Out), then use the existing authenticated updater ONCE from the standard installed location—no new installer or profile deletion:
+
+```sh
+cd "$HOME/.local/share/vultracord/app" && PATH="$HOME/.local/share/vultracord/dependencies/node-v22.23.5/bin:$PATH" python3 original-linux-release-update.py --config release-update-config.json --apply --kit "$PWD" --owner-machine-test --tag v0.1.6-launch-updater
+```
+
+After that, use the normal application menu. Exact old shipped sequence-5 and sequence-6 updaters applied the signed repair in fixtures; normal-menu/GIO tests verify subsequent automatic checks. Owner Arch/Wayland application launch and GUI warning persistence remain separate unverified gates. If the standard folder is absent/customized, stop rather than guessing a different installation or deleting retained data.
 
 ## Install once, then use the app menu
 
@@ -21,7 +33,7 @@ No GitHub account, gh CLI or token is needed. Development history stays in the s
 
 ## Completed-update and generated-file setup repairs
 
-Use the updated installer linked above if setup reported `Existing update transaction retained`. It verifies completed journals and retained backups instead of refusing their presence. Truly interrupted, corrupted or mismatched transactions still stop safely; never delete journals or profiles to bypass them. The shipped setup now admits only the bounded known app-generated startup cache and log filenames by metadata, without reading or moving their contents during installation. Unknown/unsafe files remain refused. The repair also preserves the specific native setup error in graphical dialogs. Original installer/download assets are retained for provenance; normal application update metadata is unchanged.
+Use the updated installer linked above if setup reported `Existing update transaction retained`. It verifies completed journals and retained backups instead of refusing their presence. Truly interrupted, corrupted or mismatched transactions still stop safely; never delete journals or profiles to bypass them. The shipped setup now admits only the bounded known app-generated startup cache and log filenames by metadata, without reading or moving their contents during installation. Unknown/unsafe files remain refused. The repair also preserves the specific native setup error in graphical dialogs. Original v0.1.4 installer/download assets remain retained for provenance; subsequent releases carry their own higher signed update sequences.
 
 ## Missing requirements
 

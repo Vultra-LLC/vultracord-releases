@@ -4,6 +4,10 @@
 
 No GitHub account, gh CLI or token is needed. Development history stays in the separate private repository. Corresponding shipped GPL source remains available with downloads.
 
+## Windows test installer
+
+[Download Windows Setup.exe](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.4-generated-files/Vultracord-Windows-Setup.exe) — Windows10/11 x64, ordinary user, private dependencies and Start Menu/Desktop launch. **Native Windows execution is not verified yet.** This unsigned experimental build still needs a real Windows tester for installation/startup/media. Windows automatic app updates are not implemented; Linux updates are unaffected. Do not disable Windows protections. See WINDOWS-README.md in release assets.
+
 ## Install once, then use the app menu
 
 1. Quit Vultracord if running—not Log Out. Vesktop may stay open.

@@ -36,7 +36,7 @@ Windows10/11 x64 Setup runs per user and creates Start Menu/Desktop launch entri
 
 **The Windows build remains experimental:** native GUI, media, ACL/Job behavior and account interactions have not been verified on a real Windows machine. The updater checks signed Windows-specific releases and displays a notice; it does **not** install application updates automatically.
 
-Setup refuses an existing destination rather than migrating or overwriting it. Keep an existing installation and profile intact; do not delete or rename them to circumvent this safeguard. Read **WINDOWS-README.md** in the release assets before installing.
+Setup refuses an existing destination rather than migrating or overwriting it. Keep an existing installation and profile intact; do not delete or rename them to circumvent this safeguard. Review this Windows section and the version-specific release notes before installing. Older releases may also include a **WINDOWS-README.md** asset; future releases keep those instructions here to avoid redundant downloads.
 
 ## Troubleshooting
 

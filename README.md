@@ -1,73 +1,47 @@
-# Vultracord — Linux and Windows downloads
+<p align="center">
+  <img src="assets/test.png" alt="VultraCord — desktop customization" width="900" />
+</p>
 
-[Download the Linux installer](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.10-theme-css-fetch/Vultracord-linux.run) · [Release details and all files](https://github.com/Vultra-LLC/vultracord-releases/releases/tag/v0.1.10-theme-css-fetch)
+<h1 align="center"><img src="assets/VultraCordLogo.png" alt="" width="36" /> VultraCord</h1>
 
-No GitHub account, gh CLI or token is needed. Development history stays in the separate private repository. Corresponding shipped GPL source remains available with downloads.
+<p align="center">Make your desktop client your own.</p>
 
-## Individual CSS retrieval (0.1.10, Linux + Windows)
+<p align="center">
+  <a href="https://github.com/Vultra-LLC/vultracord-releases/releases/latest"><strong>Latest release</strong></a> ·
+  <a href="docs/INSTALLATION.md">Installation</a> ·
+  <a href="https://github.com/Vultra-LLC/vultracord-releases/releases">Release notes</a>
+</p>
 
-Fixes Apply/Preview reporting “Failed to fetch” even when the catalog loaded. Both operations now read validated pinned public CSS through bounded native IPC rather than renderer connections. Preview does not autoapply; Retry preserves the failed operation. This was exercised with strict connect-src none: the browser request was genuinely blocked and the native-backed operation succeeded. No general proxy or connection-policy relaxation is added. The prior theme/security/launcher/Btrfs repairs remain.
+## Download
 
-## Earlier themes repair (0.1.9, Linux + Windows)
+Public downloads for Linux and Windows. No GitHub account or token required.
 
-Local stylesheets and explicit Allow grants now use a reviewed theme-only response path on the exact frozen native hosts. Only style/font/image permissions are added; scripts, connections and unrelated host policies are not broadly allowed. The internal `vultracord` scheme is no longer offered as a malformed external-domain permission. Native approval cancellation/errors are visible. Raw GitHub CSS gets narrowly scoped stylesheet MIME handling, with nosniff retained.
+| Platform | Installer |
+| :--- | :--- |
+| **Linux · x64** | [Download Vultracord-linux.run](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.10-theme-css-fetch/Vultracord-linux.run) |
+| **Windows · 10/11 x64** | [Download Windows Setup](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.10-theme-css-fetch/Vultracord-Windows-Setup.exe) |
 
-Online Themes opens the real Theme Library modal: a read-only public BetterDiscord catalog, search/paging, source/screenshot preview, and Apply/Remove preserving other links. The fixed-endpoint native catalog reader handles the real API's missing CORS header without OAuth, ratings or publishing. Browser tests use actual production components, real acquired public catalog/CSS bytes and built screen-style delivery. They do not certify signed-in Discord/native Windows execution or compatibility of every third-party stylesheet.
+> **Windows is experimental.** Native Windows execution is not yet verified. Setup is for new installations and will not overwrite or migrate an existing installation.
 
-Existing repaired Linux installations: fully Quit Vultracord and reopen from the application menu for the signed update. Approving a newly blocked external theme origin requires explicit trust consent and another restart. Preserve profiles/themes/backups. Windows includes the same shared fix but remains check/notice-only: its installer does not migrate or overwrite existing installations.
+## Your client, customized
 
-## Earlier Linux Btrfs capacity fix (0.1.8)
+- **Themes** — browse a public theme library, preview CSS and manage online or local stylesheets.
+- **Custom Profile** — adjust your local profile appearance with dedicated customization controls.
+- **Plugins** — configure the included client modifications around your preferences.
+- **Native foundation** — built around the original desktop runtime, not a browser-only replacement.
 
-A zero reported total inode count means dynamic/unavailable inode accounting, not exhausted capacity. The new Linux installer, dependency staging, migration, root update and refresh guards skip only the inode constraint in that case. The actual free-block/projected-staging checks and 15% disk reserve remain required; finite inode counts retain their checks.
+## Install & update
 
-Verified against actual Btrfs/ext4 filesystems in an isolated networkless VM, including before/after writes and exact production predicates. Final installer extraction and synthetic-HOME install/registration passed Btrfs-like/ext4-like inputs and still rejected low disk space/fixed-inode exhaustion. Full graphical install on the reporter machine is not claimed. No reformat, host mount or security-policy change is required.
+**Linux:** download the `.run` installer, allow it to execute and run it as your ordinary user. After setup, launch **Vultracord** from your application menu. Signed updates are checked on launch; fully Quit from the tray before reopening.
 
-That 0.1.8 release was Linux-only and retained the 0.1.7 native payload. The newer 0.1.9 theme repair updates both shared platform builds while retaining the Btrfs/launcher repairs.
+**Windows:** run Setup as your ordinary user. Startup checks notify you about updates; automatic application installation and migration are not implemented.
 
-## Windows test installer
+[Full installation guide, requirements & troubleshooting →](docs/INSTALLATION.md)
 
-[Download Windows Setup.exe](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.10-theme-css-fetch/Vultracord-Windows-Setup.exe) — Windows10/11 x64, ordinary user, private dependencies and Start Menu/Desktop launch. **Native Windows execution is not verified yet.** The prepared controller now checks signed Windows-specific public beta releases on ordinary shortcut launch. Verified-current is quiet; available/unverifiable states get a bounded notice. Windows automatic application installation/migration is NOT implemented: existing installations are retained/refused, not overwritten. Do not disable Windows protections. See WINDOWS-README.md in release assets.
+## Safety & source
 
-## Launch-check repair for existing Linux installations
+Keep your existing themes, profile and update backups. Do not delete them to bypass an installation warning, and never send passwords, tokens, login codes, signed-in profiles, raw logs or dumps.
 
-For installations predating 0.1.6 only (not a routine update command): the old installed menu path accidentally skipped BOTH update checks. Release 0.1.6 (signed sequence 7) performs one signed Linux check during ordinary launch preparation, including first launch; the final native pass skips only a duplicate check. A newer Windows-only release does not hide Linux updates. This repair retains the 0.1.5 native/source payload unchanged.
+Corresponding GPL mod source and attribution are included in the release kits and installer-source archives. Original proprietary runtime files are acquired from their publisher and hash-checked, not redistributed here. See the [license](LICENSE).
 
-An already-broken checker cannot fetch its own repair. Quit Vultracord (not Log Out), then use the existing authenticated updater ONCE from the standard installed location—no new installer or profile deletion:
-
-```sh
-cd "$HOME/.local/share/vultracord/app" && PATH="$HOME/.local/share/vultracord/dependencies/node-v22.23.5/bin:$PATH" python3 original-linux-release-update.py --config release-update-config.json --apply --kit "$PWD" --owner-machine-test --tag v0.1.6-launch-updater
-```
-
-After that, use the normal application menu. Exact old shipped sequence-5 and sequence-6 updaters applied the signed repair in fixtures; normal-menu/GIO tests verify subsequent automatic checks. Owner Arch/Wayland application launch and GUI warning persistence remain separate unverified gates. If the standard folder is absent/customized, stop rather than guessing a different installation or deleting retained data.
-
-## Install once, then use the app menu
-
-1. Quit Vultracord if running—not Log Out. Vesktop may stay open.
-2. Download **Vultracord-linux.run**, enable execution in its file permissions and run it as your ordinary user. Alternatively, if downloaded to Downloads:
-   ```sh
-   chmod +x "$HOME/Downloads/Vultracord-linux.run" && "$HOME/Downloads/Vultracord-linux.run"
-   ```
-3. Approve any proposed missing requirements. Python/GUI/system-library packages may need your normal **Linux authorization prompt**. Only that package operation is privileged; the app/installer remain non-root. No sudo command, FUSE, GitHub login or password/token sent to a developer is needed.
-4. If a real existing kit is selected, keep its location to preserve its profile. Whole-folder moving is optional and separately confirmed. Deleted kits are not inferred from stale menu shortcuts; exact known old shortcuts can be backed up and replaced, while customized files remain protected.
-5. Afterwards open **Vultracord** from your application menu. No Python command on each launch.
-
-## Completed-update and generated-file setup repairs
-
-Use the updated installer linked above if setup reported `Existing update transaction retained`. It verifies completed journals and retained backups instead of refusing their presence. Truly interrupted, corrupted or mismatched transactions still stop safely; never delete journals or profiles to bypass them. The shipped setup now admits only the bounded known app-generated startup cache and log filenames by metadata, without reading or moving their contents during installation. Unknown/unsafe files remain refused. The repair also preserves the specific native setup error in graphical dialogs. Original v0.1.4 installer/download assets remain retained for provenance; subsequent releases carry their own higher signed update sequences.
-
-## Missing requirements
-
-- Python >=3.11 and a dialog backend (Tk, zenity or kdialog) are detected. Missing Python/GUI auto-bootstrap is allowlisted for Arch, Debian 12/13, Ubuntu 24.04/26.04 and Fedora 44/45.
-- Compatible Node >=22 is reused; otherwise the installer offers a verified app-private official Node v22.23.5 download. Your system Node and shell PATH are not changed. npm is not required to run the prebuilt app.
-- Pinned original native files are checked before library inspection. Mapped missing system libraries require consent/native authorization and a successful recheck. Unknown missing libraries or unavailable native authorization fail with an explanation rather than guessing or weakening security.
-- No repositories, default audio/compositor settings or sandbox protections are changed. An obsolete game-distribution module needing retired OpenSSL 1.1 remains unavailable; obsolete crypto is not installed and does not block normal chat/media startup.
-
-First setup acquires original runtime files directly from their publisher and verifies pinned hashes. Updates are anonymous HTTPS with Ed25519 signatures, exact public-file checks and retained backups. Keep existing data and update backups; never delete them to bypass a refusal.
-
-## Source and verification
-
-The optional kit ZIP contains source.tar.xz with corresponding GPL mod source and attribution; linux-installer-source.zip contains editable installer/helpers and tests. Private development history does not make distributed GPL code secret. Original proprietary native binaries and C++ source are not redistributed or claimed recovered.
-
-Verified: real signed installer shell/extraction/menu registration; actual official Node download/extraction/version/cache checks; full pinned native setup and library inspection in a synthetic HOME; simulated missing-dependency/native-authorization/cancellation cases. No host packages were installed during testing. Actual GUI/polkit behavior on every distro and this release's owner Arch/Wayland application launch remain unverified.
-
-Experimental: this is not certification of every addon, hardware feature, live Discord compatibility, two-account sharing or Windows execution. Never send credentials, signed-in profiles, raw logs or dumps.
+[Technical notes & verification boundaries](docs/TECHNICAL-NOTES.md) · [Release policy](RELEASE-POLICY.md)

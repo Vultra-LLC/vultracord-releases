@@ -1,10 +1,14 @@
 # Vultracord — Linux and Windows downloads
 
-[Download the Linux installer](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.9-theme-loading/Vultracord-linux.run) · [Release details and all files](https://github.com/Vultra-LLC/vultracord-releases/releases/tag/v0.1.9-theme-loading)
+[Download the Linux installer](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.10-theme-css-fetch/Vultracord-linux.run) · [Release details and all files](https://github.com/Vultra-LLC/vultracord-releases/releases/tag/v0.1.10-theme-css-fetch)
 
 No GitHub account, gh CLI or token is needed. Development history stays in the separate private repository. Corresponding shipped GPL source remains available with downloads.
 
-## Themes repair (0.1.9, Linux + Windows)
+## Individual CSS retrieval (0.1.10, Linux + Windows)
+
+Fixes Apply/Preview reporting “Failed to fetch” even when the catalog loaded. Both operations now read validated pinned public CSS through bounded native IPC rather than renderer connections. Preview does not autoapply; Retry preserves the failed operation. This was exercised with strict connect-src none: the browser request was genuinely blocked and the native-backed operation succeeded. No general proxy or connection-policy relaxation is added. The prior theme/security/launcher/Btrfs repairs remain.
+
+## Earlier themes repair (0.1.9, Linux + Windows)
 
 Local stylesheets and explicit Allow grants now use a reviewed theme-only response path on the exact frozen native hosts. Only style/font/image permissions are added; scripts, connections and unrelated host policies are not broadly allowed. The internal `vultracord` scheme is no longer offered as a malformed external-domain permission. Native approval cancellation/errors are visible. Raw GitHub CSS gets narrowly scoped stylesheet MIME handling, with nosniff retained.
 
@@ -22,7 +26,7 @@ That 0.1.8 release was Linux-only and retained the 0.1.7 native payload. The new
 
 ## Windows test installer
 
-[Download Windows Setup.exe](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.9-theme-loading/Vultracord-Windows-Setup.exe) — Windows10/11 x64, ordinary user, private dependencies and Start Menu/Desktop launch. **Native Windows execution is not verified yet.** The prepared controller now checks signed Windows-specific public beta releases on ordinary shortcut launch. Verified-current is quiet; available/unverifiable states get a bounded notice. Windows automatic application installation/migration is NOT implemented: existing installations are retained/refused, not overwritten. Do not disable Windows protections. See WINDOWS-README.md in release assets.
+[Download Windows Setup.exe](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.10-theme-css-fetch/Vultracord-Windows-Setup.exe) — Windows10/11 x64, ordinary user, private dependencies and Start Menu/Desktop launch. **Native Windows execution is not verified yet.** The prepared controller now checks signed Windows-specific public beta releases on ordinary shortcut launch. Verified-current is quiet; available/unverifiable states get a bounded notice. Windows automatic application installation/migration is NOT implemented: existing installations are retained/refused, not overwritten. Do not disable Windows protections. See WINDOWS-README.md in release assets.
 
 ## Launch-check repair for existing Linux installations
 

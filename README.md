@@ -18,8 +18,8 @@ Public downloads for Linux and Windows. No GitHub account or token required.
 
 | Platform | Installer |
 | :--- | :--- |
-| **Linux · x64** | [Download Vultracord-linux.run](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.11-performance/Vultracord-linux.run) |
-| **Windows · 10/11 x64** | [Download Windows Setup](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.11-performance/Vultracord-Windows-Setup.exe) |
+| **Linux · x64** | [Download Vultracord-linux.run](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.12-plugin-expansion/Vultracord-linux.run) |
+| **Windows · 10/11 x64** | [Download Windows Setup](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.12-plugin-expansion/Vultracord-Windows-Setup.exe) |
 
 > **Windows is experimental.** Native Windows execution is not yet verified. Setup is for new installations and will not overwrite or migrate an existing installation.
 

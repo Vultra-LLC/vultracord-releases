@@ -34,21 +34,21 @@ The repaired launcher checks for signed Linux updates during startup. Fully Quit
 
 Windows10/11 x64 Setup runs per user and creates Start Menu/Desktop launch entries with private dependencies. Do not run it as Administrator or disable Windows protections.
 
-### GUI-only install or recognized v0.1.14 bootstrap
+### GUI-only install or authenticated controller bridge
 
-1. Download the **new v0.1.15 Vultracord-Windows-Setup.exe** from [this release](https://github.com/Vultra-LLC/vultracord-releases/releases/tag/v0.1.15).
-2. If Vultracord is running, choose **Quit** from its tray menu. Closing the window is not a full Quit. Keep it closed during setup; do not Log Out or delete your profile.
-3. Run Setup normally. For a new installation, follow its GUI. For the exact authenticated, unmodified public **v0.1.14 / sequence15** installation, review and approve the offered profile-preserving controller bridge. Consent defaults to No. The bridge preserves the kit, private tools, profile and sessions, and requires both the stable root and kit to be idle.
-4. After setup succeeds, open Vultracord from its normal shortcut. The new controller supports Windows-specific signed startup auto-apply. For later startup checks, fully Quit from the tray before reopening.
-5. If the GUI specifically reports a busy installation, fully Quit and retry Setup. If it remains blocked, send only an installer/app screenshot showing the sanitized stage/category, with private information hidden. No scripts, terminal commands or standalone diagnostics are required.
+1. Download the **new v0.1.16 Vultracord-Windows-Setup.exe** from [this release](https://github.com/Vultra-LLC/vultracord-releases/releases/tag/v0.1.16).
+2. Choose **Quit** from the Vultracord tray menu. Closing the window is not a full Quit. Keep it closed during setup; do not Log Out or delete your profile.
+3. Run Setup normally as your ordinary user. For a new installation, follow its GUI. Approve a profile-preserving bridge only when Setup recognizes an authenticated supported root; consent defaults to No. The known sequence16 controller bridge admits exact fresh prepared/ready v0.1.15 states and completed15→16 migration forms. The narrowly authenticated sequence15 path remains separate. Unknown installed hashes are not trusted. The bridge preserves kit, private tools, profile and sessions, and requires both stable root and kit to be idle.
+4. After setup succeeds, open Vultracord from its normal shortcut. Signed Windows kit updates remain separate from controller delivery. For later startup checks, fully Quit from the tray before reopening. General controller self-update is not supported.
+5. If blocked, send only an installer/app screenshot showing the sanitized **stage/code/reason**, with private information hidden. Only if it specifically reports busy should you infer a busy condition. No terminal commands, scripts, standalone diagnostics, profile contents or raw logs/dumps are needed.
 
-The old public v0.1.14 controller is check-only: it cannot self-install this new controller. This one-time GUI bootstrap is separate from later signed kit updates. General controller self-update is not supported.
+This release adds precise safe setup failure substages/reasons, including propagation through the updater worker IPC. It also repairs a separately source-proven bridge admission problem for authenticated predecessor publisher-cache entries. **Neither change establishes the cause of the tester's reported SETUP/relaunch failure or proves it fixed.**
 
-**Not every existing Windows installation is supported.** Older broken launchers and unknown/customized roots do not meet the exact published15 bridge authority. Setup refuses them rather than overwriting or silently repairing them. Keep their installation/profile intact; do not delete, rename or alter files to bypass refusal. Partial staging collisions before a journal remain blocked and retained; never delete journals, backups or staging to force progress.
+**Not every existing Windows installation is supported.** Unsupported older/broken or customized roots, unknown or modified cache entries, and partial staging collisions before a journal still refuse. Keep the installation/profile intact; never delete, rename or alter files, journals, backups or staging to force progress. The old check-only controller cannot deliver its own replacement; use the normal new Setup for the supported bridge.
 
-**Native feedback still needed:** actual Win32 token/ACL/reparse checks, filesystem locks/sharing/rename/durability, Job/process drain, install-to-launch, tray/full-Quit/relaunch and concurrent shortcuts remain unverified on Windows. The cause of the earlier generic `OPERATION_BLOCKED` report is unknown; it is not proven to be `KIT_BUSY` or fixed by this release. An untrusted-app popup's cause is also unverified. Setup is **not Authenticode-signed**; the kit is bound by separate signed release metadata, not a Windows publisher certificate. Do not bypass Windows protections. This is a public tester release, not a claim that all Windows behavior is proven.
+**Native feedback still needed:** actual Win32 token/DACL/reparse checks, filesystem locks/sharing/rename/durability, Job/process drain, install-to-launch, tray/full-Quit/relaunch and concurrent shortcuts remain unverified on Windows. The tester's relaunch cause is **still unknown**; it is not proven to be `KIT_BUSY`, an ACL failure, or fixed by this release. An untrusted-app popup's cause is also unverified. Setup is **not Authenticode-signed**: the externally signed Ed25519 release manifest binds the kit, not a Windows publisher certificate for the EXE. Do not disable or bypass Windows protections. This is a public tester release, not native certification.
 
-Linux startup updating is unchanged. No renderer or Linux feature change is included in this release.
+Linux updater and renderer behavior are unchanged. Both platforms retain their own signed updater assets in this Latest release.
 
 ## Troubleshooting
 

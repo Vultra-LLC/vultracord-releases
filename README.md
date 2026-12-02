@@ -18,10 +18,10 @@ Public downloads for Linux and Windows. No GitHub account or token required.
 
 | Platform | Installer |
 | :--- | :--- |
-| **Linux · x64** | [Download Vultracord-linux.run](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.15/Vultracord-linux.run) |
-| **Windows · 10/11 x64** | [Download Windows Setup](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.15/Vultracord-Windows-Setup.exe) |
+| **Linux · x64** | [Download Vultracord-linux.run](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.16/Vultracord-linux.run) |
+| **Windows · 10/11 x64** | [Download Windows Setup](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.16/Vultracord-Windows-Setup.exe) |
 
-> **Tester release — not production-certified.** Windows Setup now offers a profile-preserving controller bridge only for the exact recognized public v0.1.14 installation, then enables signed startup auto-apply. Older, unknown or customized roots are refused, not overwritten. Native Windows install/launch, locks, tray Quit and relaunch still need GUI tester feedback. [Limits & testing →](docs/INSTALLATION.md#windows)
+> **Tester release — not production-certified.** Adds precise, privacy-safe Windows setup failure diagnostics and a profile-preserving bridge for recognized authenticated v0.1.15 / sequence16 controller states (fresh prepared/ready and completed15→16 migrations). The tester's reported relaunch cause remains **unknown**, not proven fixed. Older, unknown/customized roots and pre-journal collisions still refuse. Native Windows feedback remains needed. [Limits & testing →](docs/INSTALLATION.md#windows)
 
 ## Your client, customized
 
@@ -34,7 +34,7 @@ Public downloads for Linux and Windows. No GitHub account or token required.
 
 **Linux:** download the `.run` installer, allow it to execute and run it as your ordinary user. After setup, launch **Vultracord** from your application menu. Signed updates are checked on launch; fully Quit from the tray before reopening.
 
-**Windows:** fully Quit from the tray (closing the window is not Quit), then run the new Setup as your ordinary user. Approve the recognized v0.1.14 controller bridge when offered; the old check-only launcher cannot install this controller itself. After bootstrap, the new controller supports signed startup auto-apply. Use the normal installer/app GUI only; if blocked, send a screenshot of its sanitized stage/category.
+**Windows:** fully Quit from the tray (closing the window is not Quit), then run the new Setup as your ordinary user. Approve a profile-preserving controller bridge only when Setup recognizes an authenticated supported root. Use the normal installer/app GUI only; if blocked, send a screenshot of its sanitized stage/code/reason, with private details hidden. Keep your existing data.
 
 [Full installation guide, requirements & troubleshooting →](docs/INSTALLATION.md)
 

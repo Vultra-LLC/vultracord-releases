@@ -18,10 +18,10 @@ Public downloads for Linux and Windows. No GitHub account or token required.
 
 | Platform | Installer |
 | :--- | :--- |
-| **Linux · x64** | [Download Vultracord-linux.run](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.14/Vultracord-linux.run) |
-| **Windows · 10/11 x64** | [Download Windows Setup](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.14/Vultracord-Windows-Setup.exe) |
+| **Linux · x64** | [Download Vultracord-linux.run](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.15/Vultracord-linux.run) |
+| **Windows · 10/11 x64** | [Download Windows Setup](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.15/Vultracord-Windows-Setup.exe) |
 
-> **Tester release — not production-certified.** Windows KIT_BUSY, tray reopen, full Quit/process drain and shortcut relaunch remain native-unverified. Setup is for new installations and will not overwrite or migrate an existing installation. Packaged end-to-end signed update/recovery and second activation are also unverified. [Exact test gaps →](https://github.com/Vultra-LLC/vultracord-releases/releases/tag/v0.1.14)
+> **Tester release — not production-certified.** Windows Setup now offers a profile-preserving controller bridge only for the exact recognized public v0.1.14 installation, then enables signed startup auto-apply. Older, unknown or customized roots are refused, not overwritten. Native Windows install/launch, locks, tray Quit and relaunch still need GUI tester feedback. [Limits & testing →](docs/INSTALLATION.md#windows)
 
 ## Your client, customized
 
@@ -34,7 +34,7 @@ Public downloads for Linux and Windows. No GitHub account or token required.
 
 **Linux:** download the `.run` installer, allow it to execute and run it as your ordinary user. After setup, launch **Vultracord** from your application menu. Signed updates are checked on launch; fully Quit from the tray before reopening.
 
-**Windows:** run Setup as your ordinary user. Startup checks notify you about updates; automatic application installation and migration are not implemented.
+**Windows:** fully Quit from the tray (closing the window is not Quit), then run the new Setup as your ordinary user. Approve the recognized v0.1.14 controller bridge when offered; the old check-only launcher cannot install this controller itself. After bootstrap, the new controller supports signed startup auto-apply. Use the normal installer/app GUI only; if blocked, send a screenshot of its sanitized stage/category.
 
 [Full installation guide, requirements & troubleshooting →](docs/INSTALLATION.md)
 

@@ -34,9 +34,21 @@ The repaired launcher checks for signed Linux updates during startup. Fully Quit
 
 Windows10/11 x64 Setup runs per user and creates Start Menu/Desktop launch entries with private dependencies. Do not run it as Administrator or disable Windows protections.
 
-**The Windows build remains experimental:** native GUI, media, ACL/Job behavior and account interactions have not been verified on a real Windows machine. The updater checks signed Windows-specific releases and displays a notice; it does **not** install application updates automatically.
+### GUI-only install or recognized v0.1.14 bootstrap
 
-Setup refuses an existing destination rather than migrating or overwriting it. Keep an existing installation and profile intact; do not delete or rename them to circumvent this safeguard. Review this Windows section and the version-specific release notes before installing. Older releases may also include a **WINDOWS-README.md** asset; future releases keep those instructions here to avoid redundant downloads.
+1. Download the **new v0.1.15 Vultracord-Windows-Setup.exe** from [this release](https://github.com/Vultra-LLC/vultracord-releases/releases/tag/v0.1.15).
+2. If Vultracord is running, choose **Quit** from its tray menu. Closing the window is not a full Quit. Keep it closed during setup; do not Log Out or delete your profile.
+3. Run Setup normally. For a new installation, follow its GUI. For the exact authenticated, unmodified public **v0.1.14 / sequence15** installation, review and approve the offered profile-preserving controller bridge. Consent defaults to No. The bridge preserves the kit, private tools, profile and sessions, and requires both the stable root and kit to be idle.
+4. After setup succeeds, open Vultracord from its normal shortcut. The new controller supports Windows-specific signed startup auto-apply. For later startup checks, fully Quit from the tray before reopening.
+5. If the GUI specifically reports a busy installation, fully Quit and retry Setup. If it remains blocked, send only an installer/app screenshot showing the sanitized stage/category, with private information hidden. No scripts, terminal commands or standalone diagnostics are required.
+
+The old public v0.1.14 controller is check-only: it cannot self-install this new controller. This one-time GUI bootstrap is separate from later signed kit updates. General controller self-update is not supported.
+
+**Not every existing Windows installation is supported.** Older broken launchers and unknown/customized roots do not meet the exact published15 bridge authority. Setup refuses them rather than overwriting or silently repairing them. Keep their installation/profile intact; do not delete, rename or alter files to bypass refusal. Partial staging collisions before a journal remain blocked and retained; never delete journals, backups or staging to force progress.
+
+**Native feedback still needed:** actual Win32 token/ACL/reparse checks, filesystem locks/sharing/rename/durability, Job/process drain, install-to-launch, tray/full-Quit/relaunch and concurrent shortcuts remain unverified on Windows. The cause of the earlier generic `OPERATION_BLOCKED` report is unknown; it is not proven to be `KIT_BUSY` or fixed by this release. An untrusted-app popup's cause is also unverified. Setup is **not Authenticode-signed**; the kit is bound by separate signed release metadata, not a Windows publisher certificate. Do not bypass Windows protections. This is a public tester release, not a claim that all Windows behavior is proven.
+
+Linux startup updating is unchanged. No renderer or Linux feature change is included in this release.
 
 ## Troubleshooting
 

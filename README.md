@@ -18,10 +18,10 @@ Public downloads for Linux and Windows. No GitHub account or token required.
 
 | Platform | Installer |
 | :--- | :--- |
-| **Linux · x64** | [Download Vultracord-linux.run](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.16/Vultracord-linux.run) |
-| **Windows · 10/11 x64** | [Download Windows Setup](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.16/Vultracord-Windows-Setup.exe) |
+| **Linux · x64** | [Download Vultracord-linux.run](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.17/Vultracord-linux.run) |
+| **Windows · 10/11 x64** | [Download Windows Setup](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.17/Vultracord-Windows-Setup.exe) |
 
-> **Tester release — not production-certified.** Adds precise, privacy-safe Windows setup failure diagnostics and a profile-preserving bridge for recognized authenticated v0.1.15 / sequence16 controller states (fresh prepared/ready and completed15→16 migrations). The tester's reported relaunch cause remains **unknown**, not proven fixed. Older, unknown/customized roots and pre-journal collisions still refuse. Native Windows feedback remains needed. [Limits & testing →](docs/INSTALLATION.md#windows)
+> **Tester release — not production-certified.** Windows uses measured working-space admission plus a fixed 1 GiB reserve, not a whole-drive percentage. Both launchers restore normal desktop paths for Downloads/browser integration while keeping existing appdata, login and settings in place. Recognized authenticated sequence15/16/17 bridges only; unknown/custom roots refuse. The prior Windows SETUP/relaunch cause remains **unknown**, not proven fixed; native feedback is still needed. [Limits & testing →](docs/INSTALLATION.md#windows)
 
 ## Your client, customized
 

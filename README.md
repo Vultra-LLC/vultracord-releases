@@ -18,10 +18,10 @@ Public downloads for Linux and Windows. No GitHub account or token required.
 
 | Platform | Installer |
 | :--- | :--- |
-| **Linux · x64** | [Download Vultracord-linux.run](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.17/Vultracord-linux.run) |
-| **Windows · 10/11 x64** | [Download Windows Setup](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.17/Vultracord-Windows-Setup.exe) |
+| **Linux · x64** | [Download Vultracord-linux.run](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.18/Vultracord-linux.run) |
+| **Windows · 10/11 x64** | [Download Windows Setup](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.18/Vultracord-Windows-Setup.exe) |
 
-> **Tester release — not production-certified.** Windows uses measured working-space admission plus a fixed 1 GiB reserve, not a whole-drive percentage. Both launchers restore normal desktop paths for Downloads/browser integration while keeping existing appdata, login and settings in place. Recognized authenticated sequence15/16/17 bridges only; unknown/custom roots refuse. The prior Windows SETUP/relaunch cause remains **unknown**, not proven fixed; native feedback is still needed. [Limits & testing →](docs/INSTALLATION.md#windows)
+> **Tester release — not production-certified.** Both platforms start normally without owner-machine flags or a default timed exit. Windows uses measured working space plus a fixed 1 GiB reserve, not a whole-drive percentage. GUI runtime recovery defaults to **Cancel**, retains old runtime files and reuses the same login/profile; unknown/customized roots refuse. Real Win32 ACL/Job/locking, desktop, quota and durability acceptance still needs tester feedback. Setup is not Authenticode-signed; the prior SETUP/relaunch cause is not proven fixed. [Limits & testing →](docs/INSTALLATION.md#windows)
 
 ## Your client, customized
 
@@ -34,7 +34,7 @@ Public downloads for Linux and Windows. No GitHub account or token required.
 
 **Linux:** download the `.run` installer, allow it to execute and run it as your ordinary user. After setup, launch **Vultracord** from your application menu. Signed updates are checked on launch; fully Quit from the tray before reopening.
 
-**Windows:** fully Quit from the tray (closing the window is not Quit), then run the new Setup as your ordinary user. Approve a profile-preserving controller bridge only when Setup recognizes an authenticated supported root. Use the normal installer/app GUI only; if blocked, send a screenshot of its sanitized stage/code/reason, with private details hidden. Keep your existing data.
+**Windows:** fully Quit from the tray (closing the window is not Quit), then run the new Setup as your ordinary user. Open the normal Start Menu/Desktop shortcut. If its authenticated runtime-recovery GUI appears, leave **Cancel** selected to retain the old runtime or consent to a verified clean sibling with the same existing profile. Do not run manually selected recovery scripts. If blocked, send only a screenshot of its sanitized stage/code/reason, with private details hidden. Keep your existing data.
 
 [Full installation guide, requirements & troubleshooting →](docs/INSTALLATION.md)
 

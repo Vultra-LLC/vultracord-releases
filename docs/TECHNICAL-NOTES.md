@@ -2,6 +2,16 @@
 
 These historical implementation and verification notes were moved out of the project overview. For current downloads, use the [main README](../README.md); for installation, see [Installation](INSTALLATION.md). Historical verification statements are not certification of every current native feature.
 
+## v0.1.20 · signed sequence21
+
+This tester release repairs Linux installation history validation for exact authenticated old/current generated loaders, including recognized partial sequence20 resume. Registration admits the exact authenticated predecessor and current candidate; unknown launchers, helpers, icons or desktop entries still refuse. Existing update history, backups, partial files and profiles are preserved. Windows carries a compatible authenticated controller bridge and recognized partial sequence20 recovery; ordinary testers use Setup and the normal GUI, not diagnostic scripts.
+
+Both genuine signed manifests, the actual Linux self-extractor and actual compiled NSIS installer were independently read back. Packaged controls/source, every installer archive member, matching preferred-source companions and kit hashes were checked. Fifteen genuine signed controls and the real prepared Windows checker → receipt → candidate-bound archive admission passed with genuine sequence21 signatures, real Node crypto and credential-free loopback metadata. Existing partial-resume and registration transactions passed separately. This is component proof plus actual partial resume—not a claim of one combined fresh native sequence21 install/registration run.
+
+No native owner desktop/account/device execution or Win32 GUI/ACL/Job/quota/power-loss acceptance is claimed. No Authenticode certificate or all-plugin certification is claimed; the previous Windows SETUP/relaunch cause remains unproven. Native feedback is requested after normal installation. Linux's narrow loader/history repair does not change renderer/native payload behavior or add owner-machine consent flags.
+
+Use the [current installation guide](INSTALLATION.md). Do not execute historical repair commands below for the current release or delete backups/partial installs to bypass a refusal. The following sections are archived historical records, not current setup instructions.
+
 ---
 
 # Vultracord — Linux and Windows downloads

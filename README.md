@@ -18,8 +18,8 @@ Public downloads for Linux and Windows. No GitHub account or token required.
 
 | Platform | Installer |
 | :--- | :--- |
-| **Linux · x64** | [Download Vultracord-linux.run](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.19/Vultracord-linux.run) |
-| **Windows · 10/11 x64** | [Download Windows Setup](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.19/Vultracord-Windows-Setup.exe) |
+| **Linux · x64** | [Download Vultracord-linux.run](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.20/Vultracord-linux.run) |
+| **Windows · 10/11 x64** | [Download Windows Setup](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.20/Vultracord-Windows-Setup.exe) |
 
 > **Tester release — not production-certified.** Both platforms start normally without owner-machine flags or a default timed exit. Windows uses measured working space plus a fixed 1 GiB reserve, not a whole-drive percentage. GUI runtime recovery defaults to **Cancel**, retains old runtime files and reuses the same login/profile; unknown/customized roots refuse. Real Win32 ACL/Job/locking, desktop, quota and durability acceptance still needs tester feedback. Setup is not Authenticode-signed; the prior SETUP/relaunch cause is not proven fixed. [Limits & testing →](docs/INSTALLATION.md#windows)
 
@@ -32,9 +32,9 @@ Public downloads for Linux and Windows. No GitHub account or token required.
 
 ## Install & update
 
-**Linux:** download the `.run` installer, allow it to execute and run it as your ordinary user. After setup, launch **Vultracord** from your application menu. Signed updates are checked on launch; fully Quit from the tray before reopening.
+**Linux:** v0.1.20 repairs authenticated generated-loader history and recognized partial sequence20 setup without deleting backups or profiles. Download the `.run` installer, allow it to execute and run it as your ordinary user. After setup, launch **Vultracord** from your application menu. Signed updates are checked on launch; fully Quit from the tray before reopening.
 
-**Windows:** fully Quit from the tray (closing the window is not Quit), then run v0.1.19 Setup once as your ordinary user to receive the current controller/performance changes. Measured verification/update-check subgraphs improved on the build host; real Windows installer, startup and idle speed remain unmeasured. Open the normal Start Menu/Desktop shortcut. If its authenticated runtime-recovery GUI appears, leave **Cancel** selected to retain the old runtime or consent to a verified clean sibling with the same existing profile. Do not run manually selected recovery scripts. If blocked, send only a screenshot of its sanitized stage/code/reason, with private details hidden. Keep your existing data.
+**Windows:** fully Quit from the tray, then run v0.1.20 Setup normally as your ordinary user for the compatible current controller. Open the normal Start Menu/Desktop shortcut. Recognized authenticated partial sequence20 installs can resume; unknown/customized states remain protected. Keep existing data, backups and journals. If blocked, share only the sanitized GUI stage/code/reason with private details hidden.
 
 [Full installation guide, requirements & troubleshooting →](docs/INSTALLATION.md)
 

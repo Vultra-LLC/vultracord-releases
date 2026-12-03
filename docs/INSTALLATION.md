@@ -5,7 +5,7 @@
 ## Linux
 
 1. Fully **Quit** Vultracord from its tray menu if running; closing the window is not Quit. Do not Log Out. Vesktop can stay open.
-2. Download [Vultracord-linux.run v0.1.19](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.19/Vultracord-linux.run).
+2. Download [Vultracord-linux.run v0.1.20](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.20/Vultracord-linux.run).
 3. In your file manager, open Properties / Permissions and allow the file to run as a program. Open it normally as your ordinary user and follow the installer GUI; no terminal or diagnostic scripts are required.
 4. Review any proposed missing requirements. Native authorization is requested only for reviewed system-package operations; the app and installer remain non-root.
 5. Open **Vultracord** from your normal application menu. For later signed Linux update checks, fully Quit from the tray and reopen from that menu.
@@ -21,6 +21,8 @@ No GitHub login, FUSE, sudo command, repository change or disabled sandbox is re
 
 ### Existing installations
 
+v0.1.20 (signed sequence21) repairs exact authenticated historical generated-loader transitions and recognized partial sequence20 setup. Run the new installer once with Vultracord fully Quit; keep the previous installation, partial staging, update history and backups intact. Unknown, changed or unbound state still refuses rather than being overwritten.
+
 Keep the existing kit in place to preserve its profile. Customized shortcuts and unknown files remain protected rather than silently replaced. Never delete retained update journals or backups to bypass a refusal. If an old launcher cannot check for updates, use the current normal installer instead of a terminal repair.
 
 ## Windows
@@ -30,9 +32,9 @@ Windows10/11 x64 Setup runs per user and creates normal Start Menu/Desktop launc
 ### GUI-only install and authenticated runtime recovery
 
 1. Choose **Quit** from the Vultracord tray menu. Keep it closed during setup; do not Log Out or delete your profile.
-2. Download [v0.1.19 Vultracord-Windows-Setup.exe](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.19/Vultracord-Windows-Setup.exe) and run Setup normally as your ordinary user.
+2. Download [v0.1.20 Vultracord-Windows-Setup.exe](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.20/Vultracord-Windows-Setup.exe) and run Setup normally as your ordinary user.
 3. Follow Setup's GUI. Approve a profile-preserving controller bridge only when it recognizes an authenticated supported root. Unknown/customized roots, modified files or unbound history chains refuse rather than being overwritten or cleaned up. Keep their files intact.
-4. Open Vultracord through the normal **Start Menu/Desktop shortcut**. If the authenticated runtime-recovery prompt appears, **Cancel is selected by default**: Cancel retains the old runtime without performing recovery. Consent prepares a verified clean sibling and launches the new owner-flag-free payload with the **same existing login/profile**. Supported authenticated controller states include genuine sequence19 direct and fully journal-bound selected sequence19 states. Run the new Setup once for this controller/performance delivery; arbitrary or unbound history chains are not supported.
+4. Open Vultracord through the normal **Start Menu/Desktop shortcut**. If the authenticated runtime-recovery prompt appears, **Cancel is selected by default**: Cancel retains the old runtime without performing recovery. Consent prepares a verified clean sibling and launches the new owner-flag-free payload with the **same existing login/profile**. Supported authenticated controller states include genuine sequence19 direct, fully journal-bound selected sequence19 states, and recognized authenticated partial sequence20 resume. Sequence21 retains the sequence20 native/renderer behavior with the compatible bridge; run the new Setup once for controller delivery; arbitrary or unbound history chains are not supported.
 5. Recovery leaves the old runtime and any literal **%SystemDrive%** directory in place. Do not delete, rename or move those directories, journals, backups or profile data to force progress. The supported flow is the normal installer and pinned GUI controller; optional manually selected recovery scripts are unsupported.
 6. For later startup checks, fully Quit from the tray before reopening the normal shortcut. Signed kit updates and controller delivery are separate; an old check-only controller cannot replace itself, so use the current Setup for a recognized bridge.
 7. If blocked, share only a screenshot of the normal GUI's sanitized **stage/code/reason**, hiding private information. Infer a busy condition only when the GUI reports busy. No terminal, standalone diagnostics, scripts, profile contents or raw logs/dumps are needed.

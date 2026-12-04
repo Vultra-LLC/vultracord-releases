@@ -1,3 +1,15 @@
+# v0.1.22 / signed sequence23 — Panda Visits removed
+
+Random hopping Panda Visits, its settings toggle, hidden key triggers and visit-only animation styling are excluded from executable builds. Legacy enabled preferences do not start it. Oneko, static branding, credits/licenses, native package pins and login/settings data are unchanged. The two retired implementation files remain archival locally and are excluded from packaged preferred source.
+
+The final six-target Node build emits 26 pinned outputs. The 23 focused registry/startup/browser-DOM checks cover old enabled preferences, idle advances, rerender, restart, hidden key sequences and reload without visits/timers/animations/audio/notifications. These checks do not certify all plugins or signed-in native behavior.
+
+Both actual installers, all nested kit/source members, genuine Ed25519 manifests, strict Node negative controls and candidate-bound Windows checker receipts were verified. Exact published22 prepared/ready controller bridges retain floor22 before the genuine signed23 kit hop. Linux changed renderer/source contracts and exact22 menu registration/repeat/refusals were exercised without cloning native trees. All historical Linux authorities remain, with a bounded 32-row history reader. The prior narrow generated-loader/partial20 repairs and Windows exact ACL-padding correction remain.
+
+Matching source has 3585 admitted application files and all 26 final build outputs, current packaging/loader/NSIS helpers and original license notices. This is not an all-native or all-plugin certification. Real Win32/DACL/Job/device/desktop behavior, install-to-launch and full-Quit/relaunch remain ordinary tester follow-up; the earlier Windows failure cause remains unproven. Setup is not Authenticode-signed.
+
+## Previous release
+
 # v0.1.21 / signed sequence22
 
 Corrected protected-profile ACL comparison ignores only unused allocation padding, retaining exact ordered ACE/security policy. Fixed allowlisted profile/ownership reason IDs survive GUI/worker IPC. Exact authentic direct21 prepared/ready roots bridge with retained signed21 floor; unknown/migrated-selected/unbound histories remain preserved and refused where unsupported.

@@ -18,8 +18,8 @@ Public downloads for Linux and Windows. No GitHub account or token required.
 
 | Platform | Installer |
 | :--- | :--- |
-| **Linux · x64** | [Download Vultracord-linux.run](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.21/Vultracord-linux.run) |
-| **Windows · 10/11 x64** | [Download Windows Setup](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.21/Vultracord-Windows-Setup.exe) |
+| **Linux · x64** | [Download Vultracord-linux.run](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.22/Vultracord-linux.run) |
+| **Windows · 10/11 x64** | [Download Windows Setup](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.22/Vultracord-Windows-Setup.exe) |
 
 > **Tester release — not production-certified.** Both platforms start normally without owner-machine flags or a default timed exit. Windows uses measured working space plus a fixed 1 GiB reserve, not a whole-drive percentage. GUI runtime recovery defaults to **Cancel**, retains old runtime files and reuses the same login/profile; unknown/customized roots refuse. Real Win32 ACL/Job/locking, desktop, quota and durability acceptance still needs tester feedback. Setup is not Authenticode-signed; the prior SETUP/relaunch cause is not proven fixed. [Limits & testing →](docs/INSTALLATION.md#windows)
 

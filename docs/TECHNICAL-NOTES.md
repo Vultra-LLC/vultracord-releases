@@ -1,3 +1,11 @@
+# v0.1.21 / signed sequence22
+
+Corrected protected-profile ACL comparison ignores only unused allocation padding, retaining exact ordered ACE/security policy. Fixed allowlisted profile/ownership reason IDs survive GUI/worker IPC. Exact authentic direct21 prepared/ready roots bridge with retained signed21 floor; unknown/migrated-selected/unbound histories remain preserved and refused where unsupported.
+
+Windows NSIS and Linux self-extractor were rebuilt, with unchanged renderer/native payload outputs and matching complete preferred source. Both genuine Ed25519 manifests and all nested installer/kit/source members were verified locally. The actual candidate-bound checker admits signed22 after the genuine21 controller bridge, and refuses tampered receipts. Win32 ownership/native execution, installer-to-launch, tray/full-Quit/relaunch, jobs, devices, quota and durability still require normal-GUI tester feedback. No Authenticode signature or proof of the prior tester’s root cause is claimed. The Linux21 startup/history/partial20 fixes remain unchanged; no new Linux speed or fresh native assembly claim.
+
+## Earlier technical history
+
 # Release archive & technical notes
 
 These historical implementation and verification notes were moved out of the project overview. For current downloads, use the [main README](../README.md); for installation, see [Installation](INSTALLATION.md). Historical verification statements are not certification of every current native feature.

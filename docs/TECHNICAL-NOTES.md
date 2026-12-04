@@ -1,3 +1,15 @@
+# v0.1.23 / signed sequence26 — combined tester repair
+
+Linux receives the bounded 64 MiB updater/filled TLS read repair, authenticated pending-write recovery and exact sequence21 menu compatibility (including supported absent stale-root locations). Run the installer once **in place**: the old 16 MiB checker cannot fetch its own repair. Existing profiles, source, history and backups remain protected. The corrected checker completed an actual signed public check and full archive download; that host measurement is not a PC network or performance guarantee.
+
+The final screenshare build repairs inherited Gamescope/PipeWire session-variable handling, InstantScreenshare source choice/events/cancel/lifecycle, and optional FixScreenshare error/navigation suppression. Panda Visits stays excluded; Oneko and branding remain. No real capture-quality, viewer-video or system-audio success is claimed.
+
+The prepared Windows controller admits only independently frozen published23 authority in its current-floor selector. Actual prepared/ready/repeat/negative contracts and a genuine signed26 checker receipt → exact candidate-kit hop passed. The profile check still enforces the unchanged ordered ACL policy. Real Win32, GUI, quota, process/Job, locking and durability remain tester follow-up; Setup has no Authenticode certificate and the earlier native failure cause is not proven fixed.
+
+Both compiled installers, genuine unchanged-anchor Ed25519 signatures, all nested kit/source members, current preferred helpers and license notices were independently read back. Exact21/23 Linux menu plan/apply/repeat/customization refusals passed; retained21 fixture bytes were reconciled rather than deleted. Actual26 Linux root/start/source census and repeat reached the native setup callback with 3585 source files; native execution was intercepted. Unchanged native-construction maps/setup/package pins, 74 ACL checks, 54 interruption traces and genuine signed24 root recovery/apply evidence were reused only at their matching boundaries—not relabeled as a new end-to-end native run. One canonical complete source archive backs both public source filenames.
+
+## Previous release
+
 # v0.1.22 / signed sequence23 — Panda Visits removed
 
 Random hopping Panda Visits, its settings toggle, hidden key triggers and visit-only animation styling are excluded from executable builds. Legacy enabled preferences do not start it. Oneko, static branding, credits/licenses, native package pins and login/settings data are unchanged. The two retired implementation files remain archival locally and are excluded from packaged preferred source.

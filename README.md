@@ -18,8 +18,8 @@ Public downloads for Linux and Windows. No GitHub account or token required.
 
 | Platform | Installer |
 | :--- | :--- |
-| **Linux · x64** | [Download Vultracord-linux.run](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.22/Vultracord-linux.run) |
-| **Windows · 10/11 x64** | [Download Windows Setup](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.22/Vultracord-Windows-Setup.exe) |
+| **Linux · x64** | [Download Vultracord-linux.run](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.23/Vultracord-linux.run) |
+| **Windows · 10/11 x64** | [Download Windows Setup](https://github.com/Vultra-LLC/vultracord-releases/releases/download/v0.1.23/Vultracord-Windows-Setup.exe) |
 
 > **Tester release — not production-certified.** Both platforms start normally without owner-machine flags or a default timed exit. Windows uses measured working space plus a fixed 1 GiB reserve, not a whole-drive percentage. GUI runtime recovery defaults to **Cancel**, retains old runtime files and reuses the same login/profile; unknown/customized roots refuse. Real Win32 ACL/Job/locking, desktop, quota and durability acceptance still needs tester feedback. Setup is not Authenticode-signed; the prior SETUP/relaunch cause is not proven fixed. [Limits & testing →](docs/INSTALLATION.md#windows)
 
@@ -32,9 +32,9 @@ Public downloads for Linux and Windows. No GitHub account or token required.
 
 ## Install & update
 
-**Linux:** v0.1.21 retains the sequence21 repairs for authenticated generated-loader history and recognized partial sequence20 setup without deleting backups or profiles. Download the `.run` installer, allow it to execute and run it as your ordinary user. After setup, launch **Vultracord** from your application menu. Signed updates are checked on launch; fully Quit from the tray before reopening.
+**Linux:** fully Quit from the tray and run the v0.1.23 installer **once, in place**. The old updater's 16 MiB archive limit prevents it from fetching this repair itself. Keep the existing kit, profile and backups. Later ordinary menu launches use the repaired signed update path. This release also carries Linux screenshare source/lifecycle and inherited session-environment repairs; native picker, viewer video, audio and quality still need testing.
 
-**Windows:** fully Quit from the tray, then run v0.1.21 Setup normally as your ordinary user for the current controller and corrected protected-profile check. Only unused Windows ACL allocation padding is ignored; the exact ordered two-ACE policy is unchanged. Open the normal Start Menu/Desktop shortcut. Exact direct sequence21 prepared/ready installs can bridge while retaining their signed floor until the next authenticated kit update. Existing recognized partial sequence20 recovery remains; unknown/customized states remain protected. Keep existing data, backups and journals. If blocked, share only the sanitized GUI stage/code/reason with private details hidden.
+**Windows:** fully Quit from the tray, then run v0.1.23 Setup normally as your ordinary user. The current controller recognizes exact authenticated sequence23 prepared/ready roots and retains their signed floor until the new kit is admitted. Existing recognized recovery paths remain; unknown/customized states still refuse. Keep existing data, backups and journals. If blocked, share only the sanitized GUI stage/code/reason with private details hidden.
 
 [Full installation guide, requirements & troubleshooting →](docs/INSTALLATION.md)
 
